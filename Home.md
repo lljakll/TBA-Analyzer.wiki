@@ -15,4 +15,4 @@ From the Main Menu, Navigate to the Import Menu and Select Import ITP.
 Select the file you downloaded IAW instructions in the slideshow.
 Wait...
 Go back to Main Menu
-Go to the Report Menu and select UnQual
+Go to the Report Menu and select Priority Tasks.  You can View the Report.
