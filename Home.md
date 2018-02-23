@@ -2,7 +2,7 @@
 
 Generate a TBA ART report using these instructions:
 
-[ART REPORT INSTRUCTIONS](https://github.com/lljakll/TBA-Analyzer/blob/Instructions/TBA%20Analyzer%20Instructions.pptx)
+[ART REPORT INSTRUCTIONS](https://github.com/lljakll/TBA-Analyzer/raw/Instructions/TBA%20Analyzer%20Instructions.pptx)
 
 Once the ART file is downloaded, download the latest TBA Analyzer release from:
 
