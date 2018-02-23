@@ -1,4 +1,5 @@
 # Welcome to the TBA-Analyzer wiki!
-Instruction pages:
+Instructions:
 
-[UnQual Tasks Report](https://github.com/lljakll/TBA-Analyzer/wiki/UnQual-Tasks-Report)
+Generate a TBA ART report using the slideshow below.
+
